@@ -1,19 +1,19 @@
 {
- "atualizadoEm": "06/12/2026 08:23",
+ "atualizadoEm": "07/12/2026 07:14",
  "sites": [
   {
    "nome": "Veltrix Agency — Site Oficial",
    "url": "https://veltrixagency.com.br/",
    "status": "ok",
    "code": 200,
-   "ms": 436
+   "ms": 417
   },
   {
    "nome": "GitHub Pages — Hospedagem",
    "url": "https://lucasdarochatoledo4-sketch.github.io/",
    "status": "ok",
    "code": 200,
-   "ms": 521
+   "ms": 456
   }
  ]
 }
